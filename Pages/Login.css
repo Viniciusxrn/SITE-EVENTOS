@@ -17,7 +17,7 @@
 {
     height:300px;
     width:300px;
-    background-color:rgb(252, 215, 170);
+    background-color:coral; 
     display:flex;
     flex-direction:column;
     justify-content:center;
