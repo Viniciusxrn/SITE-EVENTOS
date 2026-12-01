@@ -1,0 +1,54 @@
+*
+{
+    margin:0px;
+    padding:0px;
+}
+.container3
+{
+    height:100vh;
+    width:100vw;
+    display:grid;
+    grid-template-columns:repeat(1,auto);
+    grid-template-rows:120px;
+}
+main
+{
+    background-color:white;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+}
+header
+{
+    background-color:black;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+}
+.Links
+{
+    text-decoration:none;
+    font-size:20px;
+    color:rgb(138, 10, 138);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+nav
+{
+    margin-right:5px;
+}
+.nameApp
+{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size:30px;
+    color:rgb(138, 10, 138);
+    letter-spacing:4px;
+    margin-left:4px;
+
+}
+.Imagem
+{
+    width:400px;
+    height:300px;
+}
